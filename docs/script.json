@@ -1,0 +1,172 @@
+{
+  "title": "Two Wands, One War",
+  "subtitle": "The Untold Rivalry of Draco Malfoy and Ron Weasley",
+  "duration_seconds": 60,
+  "fps": 30,
+  "total_frames": 1800,
+  "color_palette": {
+    "slytherin_dark": "#0D1B0F",
+    "slytherin_green": "#1A472A",
+    "slytherin_silver": "#AAAAAA",
+    "gryffindor_red": "#740001",
+    "gryffindor_gold": "#D3A625",
+    "neutral_black": "#0A0A0A",
+    "fog_white": "#E8E8E0"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "name": "opening",
+      "title": "The World They Were Born Into",
+      "subtitle": "Hogwarts, 1991",
+      "duration_seconds": 20,
+      "start_frame": 0,
+      "end_frame": 600,
+      "narration": "Two boys arrived at Hogwarts on the same September night. One carried the weight of a dynasty. The other carried the burden of being last.",
+      "visual_description": "Slow cinematic zoom into Hogwarts castle through thick mist. The castle towers emerge against a moonlit sky. Split-screen dissolves: left side drenched in cold Slytherin green torchlight showing the Malfoy family crest; right side bathed in warm Gryffindor gold showing the Weasley family's worn but proud home. The two worlds collide in the center seam of the frame.",
+      "animation": {
+        "type": "cinematic_zoom_and_split",
+        "entry": "fade_from_black",
+        "exit": "cross_dissolve",
+        "parallax_layers": ["fog", "castle_silhouette", "torchlight"],
+        "text_animation": "letter_by_letter_reveal",
+        "camera_movement": "slow_push_in"
+      },
+      "text_overlays": [
+        {
+          "text": "TWO WANDS",
+          "style": "title_main",
+          "timing_frames": [30, 180],
+          "animation": "fade_scale_in"
+        },
+        {
+          "text": "ONE WAR",
+          "style": "title_secondary",
+          "timing_frames": [180, 360],
+          "animation": "slide_up_reveal"
+        },
+        {
+          "text": "Hogwarts, 1991",
+          "style": "subtitle_caption",
+          "timing_frames": [400, 580],
+          "animation": "fade_in"
+        }
+      ],
+      "mood": "mysterious, foreboding, epic",
+      "dominant_color": "#1A472A",
+      "subtitle_line": "Two boys. Two legacies. One impossible choice.",
+      "sound_cue": "Low orchestral drone. Solo cello begins. Rain on stone."
+    },
+    {
+      "id": 2,
+      "name": "conflict",
+      "title": "Blood and Belief",
+      "subtitle": "The Great Hall, The Corridors, The Battlefield",
+      "duration_seconds": 25,
+      "start_frame": 600,
+      "end_frame": 1350,
+      "narration": "Draco believed in power — in names, in blood, in the old order. Ron believed in something Draco had never been taught: that love could be a weapon stronger than any dark magic.",
+      "visual_description": "Rapid intercut sequence. Draco stands alone in the Slytherin common room, green fire reflecting in his pale eyes — his expression brittle, not cruel. Ron stands with Harry and Hermione, laughing, then suddenly serious as a duel erupts in the corridor. Slow-motion sparks from wands crossing. Close-up: Draco's jaw tightens. Close-up: Ron's knuckles whiten around his wand. The two faces fill opposite halves of the screen, separated by a blinding white flash.",
+      "animation": {
+        "type": "rapid_intercut_with_slowmo",
+        "entry": "hard_cut_from_previous",
+        "exit": "white_flash_to_black",
+        "cut_rhythm": "accelerating",
+        "slow_motion_frames": [850, 1050],
+        "shake_intensity": 0.3,
+        "text_animation": "glitch_reveal",
+        "split_screen_frames": [1100, 1300]
+      },
+      "text_overlays": [
+        {
+          "text": "BLOOD",
+          "style": "impact_word",
+          "timing_frames": [620, 720],
+          "animation": "slam_in",
+          "color": "#AAAAAA"
+        },
+        {
+          "text": "AND BELIEF",
+          "style": "impact_word",
+          "timing_frames": [720, 820],
+          "animation": "slam_in",
+          "color": "#D3A625"
+        },
+        {
+          "text": "\"You're just a blood traitor, Weasley.\"",
+          "style": "dialogue_card",
+          "character": "draco",
+          "timing_frames": [880, 1060],
+          "animation": "typewriter"
+        },
+        {
+          "text": "\"At least I know what I'm fighting for.\"",
+          "style": "dialogue_card",
+          "character": "ron",
+          "timing_frames": [1080, 1280],
+          "animation": "typewriter"
+        }
+      ],
+      "mood": "tense, electric, emotionally raw",
+      "dominant_color": "#740001",
+      "subtitle_line": "Ideology is not chosen — it is inherited. Until it isn't.",
+      "sound_cue": "Percussion enters. Strings accelerate. Tension builds to near-breaking."
+    },
+    {
+      "id": 3,
+      "name": "resolution",
+      "title": "What We Choose to Carry",
+      "subtitle": "The End of the War",
+      "duration_seconds": 15,
+      "start_frame": 1350,
+      "end_frame": 1800,
+      "narration": "When the smoke cleared, neither boy had become what the world expected. One found that loyalty was worth more than legacy. The other found that doubt had always been a form of courage.",
+      "visual_description": "Wide shot of Hogwarts courtyard, post-battle. Rubble and early dawn light. Draco stands apart from the crowds, looking at his hands — a boy stripped of his certainty. Across the courtyard, Ron looks toward the horizon with Hermione beside him, not triumphant, just tired and alive. Slow zoom out until both figures are tiny against the immensity of the castle. The two worlds — green and gold — finally blend in the soft morning light as the camera cranes skyward.",
+      "animation": {
+        "type": "slow_crane_and_dissolve",
+        "entry": "fade_from_black",
+        "exit": "fade_to_white",
+        "crane_direction": "upward",
+        "color_grade_shift": "from_dark_to_dawn",
+        "text_animation": "slow_fade_in",
+        "final_frame_hold": 60
+      },
+      "text_overlays": [
+        {
+          "text": "Draco Malfoy",
+          "style": "character_nameplate",
+          "sub_text": "chose silence over cruelty",
+          "timing_frames": [1380, 1520],
+          "animation": "fade_in_slide_up"
+        },
+        {
+          "text": "Ron Weasley",
+          "style": "character_nameplate",
+          "sub_text": "chose loyalty over glory",
+          "timing_frames": [1520, 1660],
+          "animation": "fade_in_slide_up"
+        },
+        {
+          "text": "Some wars are fought with wands.\nThe hardest ones are fought within.",
+          "style": "closing_epigraph",
+          "timing_frames": [1660, 1780],
+          "animation": "fade_in"
+        }
+      ],
+      "mood": "melancholic, hopeful, deeply human",
+      "dominant_color": "#D3A625",
+      "subtitle_line": "They never became friends. But they both became who they chose to be.",
+      "sound_cue": "Music resolves to piano and strings. Final chord sustains. Silence."
+    }
+  ],
+  "metadata": {
+    "created_by": "Vibe Coding Assignment 06",
+    "student_email": "gittamovshovich@gmail.com",
+    "framework": "Remotion 4.x",
+    "submission_date": "2026-06-16",
+    "academic_course": "Video Production using Vibe Coding",
+    "characters": ["Draco Malfoy", "Ron Weasley"],
+    "universe": "Harry Potter (J.K. Rowling)",
+    "thematic_statement": "Identity formed under pressure reveals who we truly are."
+  }
+}
